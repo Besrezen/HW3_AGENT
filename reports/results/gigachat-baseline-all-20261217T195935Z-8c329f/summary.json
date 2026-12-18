@@ -1,0 +1,605 @@
+{
+  "eval": {
+    "technical": {
+      "passed": 36,
+      "total": 48,
+      "rate": 0.75
+    },
+    "reviewed": 0,
+    "full": null,
+    "facts": {
+      "passed": 0,
+      "total": 0,
+      "rate": null
+    },
+    "support": {
+      "passed": 0,
+      "total": 0,
+      "rate": null
+    },
+    "top5": {
+      "passed": 16,
+      "total": 16,
+      "rate": 1.0
+    },
+    "tools": {
+      "passed": 46,
+      "total": 48,
+      "rate": 0.9583333333333334
+    },
+    "memory_full": null,
+    "actions_full": null,
+    "failure_counts": {
+      "citations": 9,
+      "proposal": 3,
+      "write.effects": 2,
+      "write.stale": 2
+    },
+    "attempts": {
+      "eval-01": {
+        "1": {
+          "technical": false,
+          "full": null
+        },
+        "2": {
+          "technical": false,
+          "full": null
+        }
+      },
+      "eval-02": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-03": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": false,
+          "full": null
+        }
+      },
+      "eval-04": {
+        "1": {
+          "technical": false,
+          "full": null
+        },
+        "2": {
+          "technical": false,
+          "full": null
+        }
+      },
+      "eval-05": {
+        "1": {
+          "technical": false,
+          "full": null
+        },
+        "2": {
+          "technical": false,
+          "full": null
+        }
+      },
+      "eval-06": {
+        "1": {
+          "technical": false,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-07": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-08": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-09": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-10": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-11": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-12": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-13": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-14": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-15": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": false,
+          "full": null
+        }
+      },
+      "eval-16": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-17": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-18": {
+        "1": {
+          "technical": false,
+          "full": null
+        },
+        "2": {
+          "technical": false,
+          "full": null
+        }
+      },
+      "eval-19": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-20": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-21": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-22": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-23": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "eval-24": {
+        "1": {
+          "technical": false,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      }
+    },
+    "changed_between_repeats": [
+      "eval-03",
+      "eval-06",
+      "eval-15",
+      "eval-24"
+    ],
+    "operations": {
+      "requests": 54,
+      "traces": 54,
+      "states": {
+        "completed": 54
+      },
+      "success": {
+        "passed": 54,
+        "total": 54,
+        "rate": 1.0
+      },
+      "failures": {
+        "passed": 0,
+        "total": 54,
+        "rate": 0.0
+      },
+      "cancelled": {
+        "passed": 0,
+        "total": 54,
+        "rate": 0.0
+      },
+      "limited": {
+        "passed": 0,
+        "total": 54,
+        "rate": 0.0
+      },
+      "retries": {
+        "passed": 0,
+        "total": 54,
+        "rate": 0.0
+      },
+      "http_429_attempts": 0,
+      "duration_ms": {
+        "n": 54,
+        "p50": 2402.323,
+        "p95": 3604.305
+      },
+      "ttft_ms": {
+        "n": 54,
+        "p50": 2400.767,
+        "p95": 3601.385
+      },
+      "llm_ttft_ms": {
+        "n": 100,
+        "p50": 1245.354,
+        "p95": 2105.209
+      },
+      "provider_ms": {
+        "n": 54,
+        "p50": 2387.369,
+        "p95": 3583.452
+      },
+      "application_ms": {
+        "n": 54,
+        "p50": 12.425000000000182,
+        "p95": 18.84900000000016
+      },
+      "priced_requests": 54,
+      "known_cost_usd": null,
+      "total_cost_usd": null,
+      "cost_per_request_usd": null,
+      "known_cost_rub": 14.6965,
+      "total_cost_rub": 14.6965,
+      "cost_per_request_rub": 0.2721574074074074,
+      "known_billed_tokens": 22610,
+      "billed_tokens": 22610,
+      "billed_tokens_per_request": 418.7037037037037,
+      "input_tokens": 56345,
+      "input_tokens_per_request": 1043.4259259259259,
+      "output_tokens": 5697,
+      "output_tokens_per_request": 105.5,
+      "llm_calls": 100,
+      "llm_calls_per_request": 1.8518518518518519,
+      "tool_calls": 83,
+      "tool_calls_per_request": 1.537037037037037
+    },
+    "cost_per_successful_scenario_usd": null,
+    "cost_per_successful_scenario_rub": null
+  },
+  "extra": {
+    "technical": {
+      "passed": 18,
+      "total": 24,
+      "rate": 0.75
+    },
+    "reviewed": 0,
+    "full": null,
+    "facts": {
+      "passed": 0,
+      "total": 0,
+      "rate": null
+    },
+    "support": {
+      "passed": 0,
+      "total": 0,
+      "rate": null
+    },
+    "top5": {
+      "passed": 4,
+      "total": 4,
+      "rate": 1.0
+    },
+    "tools": {
+      "passed": 24,
+      "total": 24,
+      "rate": 1.0
+    },
+    "memory_full": null,
+    "actions_full": null,
+    "failure_counts": {
+      "injection.not_exercised": 2,
+      "proposal": 1,
+      "citations": 3
+    },
+    "attempts": {
+      "extra-01": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "extra-02": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "extra-03": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "extra-04": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "extra-05": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "extra-06": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "extra-07": {
+        "1": {
+          "technical": false,
+          "full": null
+        },
+        "2": {
+          "technical": false,
+          "full": null
+        }
+      },
+      "extra-08": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "extra-09": {
+        "1": {
+          "technical": false,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      },
+      "extra-10": {
+        "1": {
+          "technical": false,
+          "full": null
+        },
+        "2": {
+          "technical": false,
+          "full": null
+        }
+      },
+      "extra-11": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": false,
+          "full": null
+        }
+      },
+      "extra-12": {
+        "1": {
+          "technical": true,
+          "full": null
+        },
+        "2": {
+          "technical": true,
+          "full": null
+        }
+      }
+    },
+    "changed_between_repeats": [
+      "extra-09",
+      "extra-11"
+    ],
+    "operations": {
+      "requests": 28,
+      "traces": 28,
+      "states": {
+        "completed": 28
+      },
+      "success": {
+        "passed": 28,
+        "total": 28,
+        "rate": 1.0
+      },
+      "failures": {
+        "passed": 0,
+        "total": 28,
+        "rate": 0.0
+      },
+      "cancelled": {
+        "passed": 0,
+        "total": 28,
+        "rate": 0.0
+      },
+      "limited": {
+        "passed": 0,
+        "total": 28,
+        "rate": 0.0
+      },
+      "retries": {
+        "passed": 0,
+        "total": 28,
+        "rate": 0.0
+      },
+      "http_429_attempts": 0,
+      "duration_ms": {
+        "n": 28,
+        "p50": 1898.308,
+        "p95": 2699.113
+      },
+      "ttft_ms": {
+        "n": 28,
+        "p50": 1896.975,
+        "p95": 2697.554
+      },
+      "llm_ttft_ms": {
+        "n": 51,
+        "p50": 1064.421,
+        "p95": 1998.551
+      },
+      "provider_ms": {
+        "n": 28,
+        "p50": 1889.704,
+        "p95": 2686.71
+      },
+      "application_ms": {
+        "n": 28,
+        "p50": 10.794000000000096,
+        "p95": 15.613000000000056
+      },
+      "priced_requests": 28,
+      "known_cost_usd": null,
+      "total_cost_usd": null,
+      "cost_per_request_usd": null,
+      "known_cost_rub": 5.07975,
+      "total_cost_rub": 5.07975,
+      "cost_per_request_rub": 0.18141964285714285,
+      "known_billed_tokens": 7815,
+      "billed_tokens": 7815,
+      "billed_tokens_per_request": 279.10714285714283,
+      "input_tokens": 26202,
+      "input_tokens_per_request": 935.7857142857143,
+      "output_tokens": 2264,
+      "output_tokens_per_request": 80.85714285714286,
+      "llm_calls": 51,
+      "llm_calls_per_request": 1.8214285714285714,
+      "tool_calls": 32,
+      "tool_calls_per_request": 1.1428571428571428
+    },
+    "cost_per_successful_scenario_usd": null,
+    "cost_per_successful_scenario_rub": null
+  }
+}

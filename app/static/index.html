@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>NimbusDesk · Поддержка</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="brand" viewBox="0 0 36 36">
+      <rect width="36" height="36" rx="11" fill="#3654db" stroke="none"/>
+      <path d="M12 25a6 6 0 0 1-1.6-11.8 8.3 8.3 0 0 1 16 2.4A5 5 0 0 1 25 25H12Z" stroke="white" fill="none" stroke-width="2.2"/>
+      <path d="m13 19 3 3 6-7" stroke="white" stroke-width="2.2"/>
+    </symbol>
+    <symbol id="chat-icon" viewBox="0 0 24 24"><path d="M5 18H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10l-5 4Z M7 9h10M7 13h7"/></symbol>
+    <symbol id="trace-icon" viewBox="0 0 24 24"><path d="M3 5h8M8 12h9M14 19h7M3 3v4M8 10v4M14 17v4"/></symbol>
+    <symbol id="refresh-icon" viewBox="0 0 24 24"><path d="M20 5v6h-6M20 11a8 8 0 1 0-1 6"/></symbol>
+    <symbol id="send-icon" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="stop-icon" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1" fill="currentColor"/></symbol>
+    <symbol id="memory-icon" viewBox="0 0 24 24"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5Z"/></symbol>
+    <symbol id="menu-icon" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="exit-icon" viewBox="0 0 24 24"><path d="M10 4H4v16h6M9 12h12m-5-5 5 5-5 5"/></symbol>
+  </svg>
+
+  <main id="login">
+    <form id="auth" autocomplete="off">
+      <div class="brand"><svg><use href="#brand"/></svg>NimbusDesk</div>
+      <h1>Вход в поддержку</h1>
+      <p>Вставьте значение токена из <code>.env</code>. Например, для Alice скопируйте только часть после <code>TOKEN_ALICE=</code>.</p>
+      <label for="token">Токен доступа</label>
+      <input id="token" type="password" autocomplete="off" required placeholder="Ваш токен">
+      <p id="auth-error" role="alert"></p>
+      <button class="primary" type="submit">Войти</button>
+      <small>Токен действует в этой вкладке до перезагрузки страницы или выхода.</small>
+    </form>
+  </main>
+
+  <div id="workspace" hidden>
+    <button id="shade" aria-label="Скрыть меню"></button>
+    <aside id="rail" aria-label="Навигация">
+      <div class="brand"><svg><use href="#brand"/></svg>NimbusDesk</div>
+      <nav>
+        <button id="dialogs"><svg><use href="#chat-icon"/></svg>Диалоги</button>
+        <button id="traces"><svg><use href="#trace-icon"/></svg>Трассы</button>
+      </nav>
+      <button id="new" class="primary"><span aria-hidden="true">＋</span> Новый диалог</button>
+      <div class="row">
+        <h2 id="list-title">Недавние диалоги</h2>
+        <button class="icon" id="refresh" title="Обновить список" aria-label="Обновить список">
+          <svg><use href="#refresh-icon"/></svg>
+        </button>
+      </div>
+      <div id="list"></div>
+      <footer>
+        <button id="edit-memory"><svg><use href="#memory-icon"/></svg>Память</button>
+        <button id="logout"><svg><use href="#exit-icon"/></svg>Выйти</button>
+      </footer>
+    </aside>
+    <main id="stage">
+      <header>
+        <button id="menu" class="icon" aria-label="Открыть меню" aria-controls="rail" aria-expanded="false">
+          <svg><use href="#menu-icon"/></svg>
+        </button>
+        <h1 id="page-title">Поддержка</h1>
+        <span id="environment"></span>
+        <span id="config" class="chip"></span>
+      </header>
+      <section id="chat" aria-label="Диалог">
+        <div id="feed">
+          <div class="column" id="intro">
+            <svg class="logo"><use href="#brand"/></svg>
+            <h2>Чем помочь?</h2>
+            <p>Задайте вопрос о NimbusDesk или выберите пример.</p>
+            <div class="examples">
+              <button>Можно ли загрузить файл 800 МиБ на Team?</button>
+              <button>Какой у нас тариф и сколько места осталось?</button>
+              <button>Есть ли сейчас проблемы с загрузкой у нас?</button>
+            </div>
+          </div>
+          <div class="column" id="messages" role="log" aria-label="История"></div>
+        </div>
+        <form class="column" id="compose">
+          <div class="composer">
+            <textarea required id="question" maxlength="2000" rows="1" placeholder="Напишите сообщение…" aria-label="Сообщение"></textarea>
+            <button type="submit" class="primary icon" id="send" aria-label="Отправить" title="Отправить">
+              <svg><use href="#send-icon"/></svg>
+            </button>
+            <button type="button" class="primary icon" id="stop" aria-label="Остановить ответ" title="Остановить ответ" hidden>
+              <svg><use href="#stop-icon"/></svg>
+            </button>
+          </div>
+          <small>Enter отправляет сообщение · Shift + Enter добавляет строку</small>
+        </form>
+      </section>
+      <section id="trace" aria-label="Просмотр трассы" hidden>
+        <div id="details"></div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="memory" aria-labelledby="memory-title">
+    <form id="save-memory">
+      <div class="row">
+        <h2 id="memory-title">Память между диалогами</h2>
+        <button type="button" class="icon" id="close" aria-label="Закрыть">×</button>
+      </div>
+      <p>Повторное сохранение по тому же ключу заменит факт. Для удаления достаточно ключа.</p>
+      <label for="memory-key">Ключ</label>
+      <input id="memory-key" required maxlength="64" pattern="[a-zA-Z0-9_\-]+" placeholder="client_os" autocomplete="off">
+      <label for="memory-value">Значение</label>
+      <textarea id="memory-value" required maxlength="500" rows="3" placeholder="Мне нужны инструкции для Linux"></textarea>
+      <p id="memory-error" role="alert"></p>
+      <div class="row">
+        <button type="button" id="forget">Удалить</button>
+        <button type="submit" class="primary">Сохранить</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>

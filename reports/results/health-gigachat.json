@@ -1,0 +1,19 @@
+{
+    "config":  "baseline",
+    "provider":  "gigachat",
+    "model":  "GigaChat-2-Max",
+    "documents":  22,
+    "domain":  "ok",
+    "llm":  "available",
+    "versions":  {
+                     "app":  "647687d6570d25b9",
+                     "agent":  "9037e067af82bc6e",
+                     "prompt":  "021afda3b40ab7da",
+                     "tools":  "e50d9f3b6e813aec",
+                     "corpus":  "fa70958e6a3c4cad",
+                     "domain":  "2a1f67f8a096f4cd",
+                     "index":  "220253cd9b5e1c0d"
+                 },
+    "postgres":  "PostgreSQL 16.12 (Debian 16.12-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+    "pgvector":  "0.8.1"
+}

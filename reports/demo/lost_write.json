@@ -1,0 +1,105 @@
+{
+  "request_id": "885cf97616f0416588259d414748a4de",
+  "question": "Подтверждение 5e06bcf0b538477b8568445b22faa071",
+  "session": "demo",
+  "answer": "T1042",
+  "state": "completed",
+  "config": "baseline",
+  "created_at": "2026-12-17T19:07:40.472044+00:00",
+  "result": {
+    "status": "open",
+    "subject": "Подготовь обращение: загрузка медленная",
+    "user_id": "alice",
+    "priority": "P2",
+    "tenant_id": "aurora",
+    "ticket_id": "T1042",
+    "service_id": "upload",
+    "description": "Подготовь обращение: загрузка медленная"
+  },
+  "trace": {
+    "error": null,
+    "model": "mock-v1",
+    "spans": [
+      {
+        "name": "proposal",
+        "status": "ok",
+        "start_ms": 4.958,
+        "duration_ms": 3.954,
+        "proposal_id": "5e06bcf0b538477b8568445b22faa071"
+      },
+      {
+        "args": {
+          "subject": "Подготовь обращение: загрузка медленная",
+          "priority": "P2",
+          "service_id": "upload",
+          "description": "Подготовь обращение: загрузка медленная"
+        },
+        "name": "create_ticket",
+        "error": "transport",
+        "retry": 0,
+        "status": "error",
+        "start_ms": 8.933,
+        "duration_ms": 10.903,
+        "proposal_id": "5e06bcf0b538477b8568445b22faa071"
+      },
+      {
+        "args": {
+          "subject": "Подготовь обращение: загрузка медленная",
+          "priority": "P2",
+          "service_id": "upload",
+          "description": "Подготовь обращение: загрузка медленная"
+        },
+        "name": "create_ticket",
+        "retry": 1,
+        "result": {
+          "status": "open",
+          "subject": "Подготовь обращение: загрузка медленная",
+          "user_id": "alice",
+          "priority": "P2",
+          "tenant_id": "aurora",
+          "ticket_id": "T1042",
+          "service_id": "upload",
+          "description": "Подготовь обращение: загрузка медленная"
+        },
+        "status": "ok",
+        "start_ms": 220.346,
+        "duration_ms": 5.623,
+        "proposal_id": "5e06bcf0b538477b8568445b22faa071"
+      },
+      {
+        "name": "commit",
+        "status": "ok",
+        "start_ms": 226.023,
+        "duration_ms": 1.188
+      }
+    ],
+    "state": "completed",
+    "budget": {
+      "deadline_s": 55,
+      "input_bytes": 0,
+      "reserved_output": 0
+    },
+    "config": "baseline",
+    "retries": 1,
+    "ttft_ms": null,
+    "cost_usd": null,
+    "provider": "mock",
+    "versions": {
+      "app": "118a61e3e6fd9ba6",
+      "agent": "c986ff86139f60df",
+      "index": "220253cd9b5e1c0d",
+      "tools": "e50d9f3b6e813aec",
+      "corpus": "fa70958e6a3c4cad",
+      "domain": "2a1f67f8a096f4cd",
+      "prompt": "7548434a72838105"
+    },
+    "llm_calls": 0,
+    "timestamp": "2026-12-17T19:07:40.476106+00:00",
+    "request_id": "885cf97616f0416588259d414748a4de",
+    "tool_calls": 2,
+    "duration_ms": 227.219,
+    "provider_ms": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

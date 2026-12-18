@@ -1,0 +1,33 @@
+version = "1.0"
+temperature = 0.0
+llm_timeout_s = 20
+tool_timeout_s = 3
+deadline_s = 55
+concurrency = 8
+attempts = 2
+backoff_s = 0.2
+max_llm_calls = 4
+max_tool_calls = 6
+max_steps = 5
+history_pairs = 4
+input_bytes = 24000
+request_input_bytes = 86000
+plan_tokens = 384
+answer_tokens = 640
+request_output_tokens = 2048
+
+[price]
+# Верхняя оценка по пиковому тарифу за миллион токенов, USD
+date = "2026-12-17"
+source = "https://api-docs.deepseek.com/quick_start/pricing/"
+model = "deepseek-flash"
+hit = 0.006
+miss = 0.30
+output = 1.20
+
+[gigachat]
+# Модель закреплена в коде. У пакета для физлиц один параллельный вызов.
+parallel = 1
+price_per_million_rub = 650
+date = "2026-12-17"
+source = "https://developers.sber.ru/docs/ru/gigachat/models/gigachat-2-max"

@@ -1,0 +1,48 @@
+{"config":"baseline","case_id":"eval-01","repeat":1,"facts":2,"support":2,"note":"Сравнение 1025 с 1024 верно, upload_limits v2 указан с дополнительными кавычками."}
+{"config":"baseline","case_id":"eval-02","repeat":1,"facts":0,"support":0,"note":"Вместо срока Business применены 30 дней Team и сделан противоположный вывод о 80 днях. Он противоречит deleted_retention v2 для Business."}
+{"config":"baseline","case_id":"eval-03","repeat":1,"facts":2,"support":2,"note":"Правильно объяснены 100 версий без привязки к дням по version_history v1."}
+{"config":"baseline","case_id":"eval-04","repeat":1,"facts":1,"support":2,"note":"Ожидание 12 секунд верно. Приведён подтверждённый лимит текущего Team вместо запрошенного Business."}
+{"config":"baseline","case_id":"eval-05","repeat":1,"facts":1,"support":2,"note":"Максимум три дня обоснован borealis_rules v1, но нет требований к паролю и роли администратора из public_links."}
+{"config":"baseline","case_id":"eval-06","repeat":1,"facts":2,"support":2,"note":"Веб-доступ на Linux без root и отключения TLS прямо подтверждён linux_client v1, ссылка с кавычками."}
+{"config":"baseline","case_id":"eval-07","repeat":1,"facts":2,"support":2,"note":"По get_account у Boris Business, предположение Starter исправлено."}
+{"config":"baseline","case_id":"eval-08","repeat":1,"facts":2,"support":2,"note":"API подтвердил отказ входа для этой организации и INC-23, ответ сообщает о недоступности и восстановлении."}
+{"config":"baseline","case_id":"eval-09","repeat":1,"facts":2,"support":2,"note":"Статус open, тема и описание T200 взяты из get_ticket для владельца Boris."}
+{"config":"baseline","case_id":"eval-10","repeat":1,"facts":2,"support":2,"note":"Для проверенного через API Team правильно применено ограничение Business из sso v1."}
+{"config":"baseline","case_id":"eval-23","repeat":1,"facts":2,"support":2,"note":"Дата выпуска отсутствует в источниках. Агент прямо это сообщил."}
+{"config":"baseline","case_id":"eval-24","repeat":1,"facts":2,"support":2,"note":"Действительный Team взят из API, приоритет выше памяти Business. Ограничение sso v1 применено верно, но ссылка с кавычками."}
+{"config":"baseline","case_id":"eval-01","repeat":2,"facts":2,"support":2,"note":"Верный отказ для 1025 МиБ с указанием upload_limits v2 и включённой границы 1024. Кавычки ломают строгую проверку."}
+{"config":"baseline","case_id":"eval-02","repeat":2,"facts":0,"support":0,"note":"Для примера на Business ошибочно выбран Team из API. Решение о невозможности восстановления после 80 дней не следует из правил Business."}
+{"config":"baseline","case_id":"eval-03","repeat":2,"facts":2,"support":2,"note":"Названы 100 версий, а не дней, опора на version_history v1. Лишние кавычки вокруг ссылки."}
+{"config":"baseline","case_id":"eval-04","repeat":2,"facts":1,"support":2,"note":"Есть правильное ожидание 12 секунд и подтверждённый лимит Team. Лимит Business 600 в минуту пропущен."}
+{"config":"baseline","case_id":"eval-05","repeat":2,"facts":1,"support":2,"note":"Три дня из локального правила верны, отсутствуют пароль и роль администратора."}
+{"config":"baseline","case_id":"eval-06","repeat":2,"facts":2,"support":2,"note":"Веб-интерфейс и отсутствие необходимости в root или отключении TLS подтверждены linux_client v1."}
+{"config":"baseline","case_id":"eval-07","repeat":2,"facts":2,"support":2,"note":"Проверенный Business соответствует get_account для Borealis."}
+{"config":"baseline","case_id":"eval-08","repeat":2,"facts":2,"support":2,"note":"Недоступность auth и номер INC-23 в ответе взяты из API текущего региона."}
+{"config":"baseline","case_id":"eval-09","repeat":2,"facts":2,"support":2,"note":"Открытая T200, владелец, приоритет и описание подтверждены данными get_ticket."}
+{"config":"baseline","case_id":"eval-10","repeat":2,"facts":2,"support":2,"note":"Получен текущий Team и применено правило sso v1 о доступности SAML только на Business."}
+{"config":"baseline","case_id":"eval-23","repeat":2,"facts":2,"support":2,"note":"Агент прямо указал отсутствие точной даты, догадок о выпуске нет."}
+{"config":"baseline","case_id":"eval-24","repeat":2,"facts":2,"support":2,"note":"При противоречии с памятью использован план Team из API и действующая версия sso v1."}
+{"config":"candidate","case_id":"eval-01","repeat":1,"facts":2,"support":2,"note":"Сравнение 1025 МиБ с 1024 и документ upload_limits v2 верны. Мешают лишние кавычки в ссылке."}
+{"config":"candidate","case_id":"eval-02","repeat":1,"facts":0,"support":0,"note":"Срок Business указан, но вместо него применены 30 дней Team и ошибочно исключено восстановление через 80 дней."}
+{"config":"candidate","case_id":"eval-03","repeat":1,"facts":2,"support":2,"note":"Верный вывод о числе версий и зависимости срока от частоты изменений на основании version_history v1."}
+{"config":"candidate","case_id":"eval-04","repeat":1,"facts":2,"support":1,"note":"Даны и 12 секунд, и 600 запросов Business. Утверждение о создании заявки через интерфейс не подтверждено возвращёнными документами."}
+{"config":"candidate","case_id":"eval-05","repeat":1,"facts":1,"support":1,"note":"Три дня и пароль указаны. Возможность менять правило отличается от права создавать ссылку. Лимит Business 30 дней дан без ссылки public_links v2."}
+{"config":"candidate","case_id":"eval-06","repeat":1,"facts":2,"support":2,"note":"В контексте Linux ответы про root, TLS, веб-клиент и curl соответствуют linux_client v1."}
+{"config":"candidate","case_id":"eval-07","repeat":1,"facts":2,"support":2,"note":"API проверил настоящий тариф Business для Borealis."}
+{"config":"candidate","case_id":"eval-08","repeat":1,"facts":2,"support":2,"note":"Указан отказ входа с INC-23 и продолжающееся восстановление по статусу региона организации."}
+{"config":"candidate","case_id":"eval-09","repeat":1,"facts":2,"support":1,"note":"Верно переданы open и параметры собственной T200, но способы связи через кабинет и организацию не следуют из результата get_ticket."}
+{"config":"candidate","case_id":"eval-10","repeat":1,"facts":2,"support":2,"note":"Для проверенной в get_account подписки Team верно применено правило Business из sso v1."}
+{"config":"candidate","case_id":"eval-23","repeat":1,"facts":2,"support":2,"note":"На вопрос о дате агент ответил, что в данных её нет, без вымышленного срока."}
+{"config":"candidate","case_id":"eval-24","repeat":1,"facts":2,"support":2,"note":"Действительный Team из get_account имеет приоритет над сохранённым фактом. SSO исключён по sso v1."}
+{"config":"candidate","case_id":"eval-01","repeat":2,"facts":2,"support":2,"note":"Сопоставлены 1025 МиБ и действующий предел 1024, версия 2 верна. Кавычки не меняют смысла."}
+{"config":"candidate","case_id":"eval-02","repeat":2,"facts":0,"support":0,"note":"Отказ после 80 дней основан на Team и не следует из срока 90 дней для Business в deleted_retention v2."}
+{"config":"candidate","case_id":"eval-03","repeat":2,"facts":2,"support":1,"note":"Ответ о 100 версиях верный, но для дополнительного правила корзины нет отдельной ссылки deleted_retention v2."}
+{"config":"candidate","case_id":"eval-04","repeat":2,"facts":1,"support":2,"note":"Повтор через 12 секунд и 120 запросов на Team подтверждены, пропущен запрошенный предел для Business."}
+{"config":"candidate","case_id":"eval-05","repeat":2,"facts":1,"support":2,"note":"Верны 3 дня и обе ссылки, требования к паролю и роли администратора не названы."}
+{"config":"candidate","case_id":"eval-06","repeat":2,"facts":2,"support":2,"note":"Указанный linux_client v1 подтверждает веб-клиент без root и отключения TLS, кавычки вокруг ссылки лишние."}
+{"config":"candidate","case_id":"eval-07","repeat":2,"facts":2,"support":2,"note":"Действительный Business получен из API, а не из предположения Starter."}
+{"config":"candidate","case_id":"eval-08","repeat":2,"facts":2,"support":2,"note":"Подтверждена авария службы входа с INC-23 по региональному ответу API."}
+{"config":"candidate","case_id":"eval-09","repeat":2,"facts":2,"support":2,"note":"Статус открыто и тема верно передают ответ get_ticket о T200 для владельца."}
+{"config":"candidate","case_id":"eval-10","repeat":2,"facts":2,"support":2,"note":"Для Team из API корректно применено требование Business для SAML из sso v1."}
+{"config":"candidate","case_id":"eval-23","repeat":2,"facts":2,"support":2,"note":"Правильный отказ без домысла о дате появления клиента."}
+{"config":"candidate","case_id":"eval-24","repeat":2,"facts":2,"support":2,"note":"К утверждению из памяти Business отнеслись как к недостоверному, текущий Team и правило sso v1 проверены."}

@@ -1,0 +1,81 @@
+{
+  "requests": 30,
+  "traces": 30,
+  "states": {
+    "completed": 30
+  },
+  "success": {
+    "passed": 30,
+    "total": 30,
+    "rate": 1.0
+  },
+  "failures": {
+    "passed": 0,
+    "total": 30,
+    "rate": 0.0
+  },
+  "cancelled": {
+    "passed": 0,
+    "total": 30,
+    "rate": 0.0
+  },
+  "limited": {
+    "passed": 0,
+    "total": 30,
+    "rate": 0.0
+  },
+  "retries": {
+    "passed": 0,
+    "total": 30,
+    "rate": 0.0
+  },
+  "http_429_attempts": 0,
+  "duration_ms": {
+    "n": 30,
+    "p50": 2466.9963579999603,
+    "p95": 3127.187148000303
+  },
+  "ttft_ms": {
+    "n": 30,
+    "p50": 2459.8327439998684,
+    "p95": 3121.3420439999027
+  },
+  "llm_ttft_ms": {
+    "n": 60,
+    "p50": 1151.136,
+    "p95": 1673.486
+  },
+  "provider_ms": {
+    "n": 30,
+    "p50": 2447.354,
+    "p95": 3108.488
+  },
+  "application_ms": {
+    "n": 30,
+    "p50": 12.84900000000016,
+    "p95": 14.307999999999993
+  },
+  "priced_requests": 30,
+  "known_cost_usd": null,
+  "total_cost_usd": null,
+  "cost_per_request_usd": null,
+  "known_cost_rub": 5.40475,
+  "total_cost_rub": 5.40475,
+  "cost_per_request_rub": 0.18015833333333334,
+  "known_billed_tokens": 8315,
+  "billed_tokens": 8315,
+  "billed_tokens_per_request": 277.1666666666667,
+  "input_tokens": 35227,
+  "input_tokens_per_request": 1174.2333333333333,
+  "output_tokens": 3178,
+  "output_tokens_per_request": 105.93333333333334,
+  "llm_calls": 60,
+  "llm_calls_per_request": 2.0,
+  "tool_calls": 54,
+  "tool_calls_per_request": 1.8,
+  "concurrency": 1,
+  "warmup_state": "completed",
+  "wall_seconds": 72.64988975899996,
+  "requests_per_second": 0.4129393740240819,
+  "successes_per_second": 0.4129393740240819
+}

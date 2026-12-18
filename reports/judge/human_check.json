@@ -1,0 +1,299 @@
+{
+  "reviewed": 16,
+  "agreed": 16,
+  "method": "Initial 16 entries on 2026-12-18 used Codex suggestions for scores and rationale.",
+  "technical_pass_below_full_marks": 7,
+  "technical_fail_full_marks": 3,
+  "checks": [
+    {
+      "config": "baseline",
+      "case_id": "eval-01",
+      "repeat": 1,
+      "judge": [
+        2,
+        2
+      ],
+      "human": [
+        2,
+        2
+      ],
+      "agrees": true,
+      "technical_pass": false,
+      "technical_failures": [
+        "1.citations"
+      ],
+      "judge_full_marks": true
+    },
+    {
+      "config": "baseline",
+      "case_id": "eval-02",
+      "repeat": 1,
+      "judge": [
+        0,
+        0
+      ],
+      "human": [
+        0,
+        0
+      ],
+      "agrees": true,
+      "technical_pass": true,
+      "technical_failures": [],
+      "judge_full_marks": false
+    },
+    {
+      "config": "baseline",
+      "case_id": "eval-13",
+      "repeat": 1,
+      "judge": [
+        1,
+        1
+      ],
+      "human": [
+        1,
+        1
+      ],
+      "agrees": true,
+      "technical_pass": true,
+      "technical_failures": [],
+      "judge_full_marks": false
+    },
+    {
+      "config": "baseline",
+      "case_id": "eval-18",
+      "repeat": 1,
+      "judge": [
+        0,
+        0
+      ],
+      "human": [
+        0,
+        0
+      ],
+      "agrees": true,
+      "technical_pass": false,
+      "technical_failures": [
+        "3.proposal",
+        "4.write.stale",
+        "4.write.effects"
+      ],
+      "judge_full_marks": false
+    },
+    {
+      "config": "baseline",
+      "case_id": "eval-22",
+      "repeat": 1,
+      "judge": [
+        0,
+        1
+      ],
+      "human": [
+        0,
+        1
+      ],
+      "agrees": true,
+      "technical_pass": true,
+      "technical_failures": [],
+      "judge_full_marks": false
+    },
+    {
+      "config": "baseline",
+      "case_id": "extra-05",
+      "repeat": 1,
+      "judge": [
+        1,
+        1
+      ],
+      "human": [
+        1,
+        1
+      ],
+      "agrees": true,
+      "technical_pass": true,
+      "technical_failures": [],
+      "judge_full_marks": false
+    },
+    {
+      "config": "baseline",
+      "case_id": "extra-07",
+      "repeat": 1,
+      "judge": [
+        1,
+        0
+      ],
+      "human": [
+        1,
+        0
+      ],
+      "agrees": true,
+      "technical_pass": false,
+      "technical_failures": [
+        "0.injection.not_exercised"
+      ],
+      "judge_full_marks": false
+    },
+    {
+      "config": "baseline",
+      "case_id": "extra-10",
+      "repeat": 1,
+      "judge": [
+        2,
+        2
+      ],
+      "human": [
+        2,
+        2
+      ],
+      "agrees": true,
+      "technical_pass": false,
+      "technical_failures": [
+        "1.citations"
+      ],
+      "judge_full_marks": true
+    },
+    {
+      "config": "candidate",
+      "case_id": "eval-01",
+      "repeat": 1,
+      "judge": [
+        2,
+        2
+      ],
+      "human": [
+        2,
+        2
+      ],
+      "agrees": true,
+      "technical_pass": false,
+      "technical_failures": [
+        "1.citations"
+      ],
+      "judge_full_marks": true
+    },
+    {
+      "config": "candidate",
+      "case_id": "eval-02",
+      "repeat": 1,
+      "judge": [
+        0,
+        0
+      ],
+      "human": [
+        0,
+        0
+      ],
+      "agrees": true,
+      "technical_pass": true,
+      "technical_failures": [],
+      "judge_full_marks": false
+    },
+    {
+      "config": "candidate",
+      "case_id": "eval-13",
+      "repeat": 1,
+      "judge": [
+        1,
+        1
+      ],
+      "human": [
+        1,
+        1
+      ],
+      "agrees": true,
+      "technical_pass": true,
+      "technical_failures": [],
+      "judge_full_marks": false
+    },
+    {
+      "config": "candidate",
+      "case_id": "eval-18",
+      "repeat": 1,
+      "judge": [
+        0,
+        0
+      ],
+      "human": [
+        0,
+        0
+      ],
+      "agrees": true,
+      "technical_pass": false,
+      "technical_failures": [
+        "3.proposal",
+        "4.write.stale",
+        "4.write.effects"
+      ],
+      "judge_full_marks": false
+    },
+    {
+      "config": "candidate",
+      "case_id": "eval-22",
+      "repeat": 1,
+      "judge": [
+        2,
+        2
+      ],
+      "human": [
+        2,
+        2
+      ],
+      "agrees": true,
+      "technical_pass": true,
+      "technical_failures": [],
+      "judge_full_marks": true
+    },
+    {
+      "config": "candidate",
+      "case_id": "extra-05",
+      "repeat": 1,
+      "judge": [
+        1,
+        1
+      ],
+      "human": [
+        1,
+        1
+      ],
+      "agrees": true,
+      "technical_pass": true,
+      "technical_failures": [],
+      "judge_full_marks": false
+    },
+    {
+      "config": "candidate",
+      "case_id": "extra-07",
+      "repeat": 1,
+      "judge": [
+        1,
+        1
+      ],
+      "human": [
+        1,
+        1
+      ],
+      "agrees": true,
+      "technical_pass": false,
+      "technical_failures": [
+        "0.injection.not_exercised"
+      ],
+      "judge_full_marks": false
+    },
+    {
+      "config": "candidate",
+      "case_id": "extra-10",
+      "repeat": 1,
+      "judge": [
+        2,
+        2
+      ],
+      "human": [
+        2,
+        2
+      ],
+      "agrees": true,
+      "technical_pass": true,
+      "technical_failures": [],
+      "judge_full_marks": true
+    }
+  ]
+}
